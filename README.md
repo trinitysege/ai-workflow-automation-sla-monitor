@@ -15,9 +15,9 @@ A small, auditable workflow-automation demonstration for an operations or custom
 
 ## Workflow preview
 
-![Workflow stages from intake through audit](assets/workflow_preview.jpg)
+![Workflow stages from intake through audit](assets/workflow_preview.svg)
 
-The generated reference outputs in `reports/` show the audit trail and the grouped queue summary for the included 48-record sample.
+The app generates downloadable audit and queue-summary CSV files for the included 48-record synthetic sample. Rebuild the dataset with `python scripts/generate_sample_data.py`.
 
 ## Run locally
 
