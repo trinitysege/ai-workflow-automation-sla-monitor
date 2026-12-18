@@ -6,6 +6,11 @@ A small, auditable workflow-automation demonstration for an operations or custom
 
 > **Scope and honesty:** the workflow uses deterministic, documented rules. It is not an LLM agent, does not connect to Zendesk/Jira/email, and does not execute external actions. It produces proposed routing and next steps for a human operator. Sensitive cases are explicitly held for human review.
 
+
+## Live demo
+
+[Open the deployed Streamlit application](https://trinitysege-ai-workflow-automation-sla-monitor-app-ggaae9.streamlit.app/)
+
 ## What this demonstrates
 
 - **Automation design:** repeatable intake → validation → classification → routing → SLA monitoring → audit output.
