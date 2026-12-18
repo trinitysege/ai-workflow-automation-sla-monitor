@@ -1,5 +1,8 @@
 # Workflow Automation & SLA Monitor
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![Python CI](https://github.com/trinitysege/ai-workflow-automation-sla-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/trinitysege/ai-workflow-automation-sla-monitor/actions/workflows/ci.yml)
 
 A small, auditable workflow-automation demonstration for an operations or customer-support team. It takes a queue of incoming support tickets, validates the records, assigns a priority, routes each ticket to a specialist queue, checks the service-level target, and creates a reviewable action log.
